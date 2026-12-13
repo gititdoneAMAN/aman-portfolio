@@ -1,0 +1,129 @@
+/* The desktop check rows keep their space from the first frame. */
+.boot[hidden]{display:none}
+.boot:not([hidden])~.intro,.boot:not([hidden])~.base{visibility:hidden;pointer-events:none}
+.boot{
+  position:absolute;left:7.45%;width:34.25%;top:var(--top);bottom:var(--top);
+  display:flex;flex-direction:column;align-items:stretch;justify-content:center;
+  font-size:clamp(1rem,min(1.4vw,2.55svh),1.8rem);letter-spacing:.06em;
+}
+.boot-terminal{text-transform:uppercase;animation:boot-out .22s 4.32s ease-in both}
+.boot-prompt{display:flex;align-items:center;gap:.5em;font-weight:600;font-size:1.33em;line-height:1.2;letter-spacing:.075em;margin-bottom:1em}
+.check{display:grid;grid-template-columns:max-content minmax(12px,1fr) max-content;align-items:baseline;column-gap:.7em;line-height:1.9;color:var(--ice);animation:boot-in .19s var(--start) both}
+.check i{border-bottom:2px dotted var(--line);height:0;min-width:0}
+.check b{font-weight:600;color:var(--white);animation:boot-in .15s calc(var(--start) + .43s) both}
+.boot-bar{height:.79em;border:1px solid var(--white);padding:2px;margin:1.4em 0 1em}
+.boot-bar:after{content:"";display:block;height:100%;background:repeating-linear-gradient(to right,var(--white) 0 calc(5% - 2px),transparent calc(5% - 2px) 5%);animation:boot-progress 3.7s .2s steps(20,end) both}
+.boot-ready{animation:boot-in .18s 3.12s both;text-transform:none;letter-spacing:.035em;line-height:1.5}
+.boot-ready span{display:inline-block;margin-left:.24em;width:.56em;height:.12em;background:currentColor}
+.skip-boot{align-self:flex-start;display:flex;align-items:center;margin-top:1em;min-height:40px;color:var(--ice);font-size:max(.9rem,.8em);text-decoration:underline;text-underline-offset:.24em}
+.skip-boot:hover{color:var(--white)}
+@keyframes boot-in{from{opacity:0}to{opacity:1}}
+@keyframes boot-out{to{opacity:0}}
+@keyframes boot-progress{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media(max-height:520px){
+  .boot{top:var(--top);bottom:24px;font-size:.94rem}
+  .boot-prompt{margin-bottom:.5em}
+  .check{line-height:1.65}
+  .boot-bar{margin:.8em 0 .5em}
+  .skip-boot{margin-top:.3em}
+}
+@media(prefers-reduced-motion:reduce){
+  .boot{display:none}
+  .boot:not([hidden])~.intro,.boot:not([hidden])~.base{visibility:visible;pointer-events:auto}
+}
+
+/* A direct route from the header, including narrow touch screens. */
+.quick-open,.quick-resume{display:flex;align-items:center;justify-content:center;gap:.52em;padding:0 .94em;min-height:2.55em;border:1px solid;white-space:nowrap;font-weight:600;letter-spacing:.025em}
+.quick-open{font-size:clamp(1rem,1.1vw,1.3rem);margin-left:clamp(22px,2.55vw,54px)}
+.quick-open svg,.quick-resume svg,.quick-links svg{width:1.15em;height:1.15em;stroke-width:1.65;flex:none}
+.quick-open:hover,.quick-open:focus-visible,.quick-resume{background:var(--white);color:var(--blue);border-color:var(--white)}
+.quick-open+.audio{margin-left:clamp(12px,1.7vw,36px)}
+@media(max-width:1050px){
+  header nav{gap:1.9vw}
+  .quick-open{font-size:.93rem;padding:0 .65em;margin-left:1.92vw}
+  .quick-open+.audio{margin-left:.95vw}
+}
+@media(min-width:761px) and (max-width:884px){
+  header nav{font-size:.92rem;gap:1.58vw;letter-spacing:.025em}
+  .quick-open svg{display:none}
+  .logo span{padding-left:9px}
+  .logo{gap:9px}
+}
+@media(max-width:760px){
+  .quick-open{margin-left:auto;min-height:36px;font-size:.89rem;padding:0 .65em}
+  .quick-open+.audio{margin:0 1px 0 1.8vw}
+}
+@media(max-width:370px){
+  .quick-open{padding:0 .52em}
+  .quick-open svg{display:none}
+  .quick-open+.audio{margin-left:2px}
+  .hamburger{width:37px}
+}
+
+/* Quick view stays in one scrollable document. */
+#overview{width:min(93vw,1110px);max-height:90svh;padding:0 clamp(22px,3.5vw,52px) 32px;line-height:1.45;scrollbar-color:var(--line) var(--blue)}
+.overview-top{display:flex;align-items:center;gap:clamp(20px,3.3vw,54px);text-transform:none;letter-spacing:.02em;padding:.9em 0}
+.overview-top strong{font-size:1.16rem;letter-spacing:.04em}
+.quick-jumps{display:flex;align-items:center;gap:clamp(20px,2.4vw,38px);margin-right:auto}
+.quick-jumps button{padding:.56em 0;color:var(--ice);border-bottom:2px solid transparent}
+.quick-jumps button[aria-current],.quick-jumps button:hover{color:var(--white);border-color:currentColor}
+.quick-resume{font-size:.98rem}
+.quick-resume:hover{background:var(--ice)}
+#overview .close{position:static;transform:none;margin:0 -9px 0 -13px;font-size:1.9rem;font-weight:500;min-width:44px}
+#overview .close:hover{background:#d9e7ff20}
+#overview .detail{font-size:1.04rem;line-height:1.48;padding:1.65em 0}
+#overview h2{font-size:clamp(1.85rem,2.16vw,2.36rem);margin-bottom:.63em;letter-spacing:-.028em}
+#overview h3{font-size:1.275em}
+#overview #text-about{border:0}
+#overview .about-grid{grid-template-columns:1.32fr 1fr;gap:5%}
+#overview .quick-profile h2{font-size:clamp(2rem,3.25vw,2.93rem);letter-spacing:-.042em;margin:0 0 .23em}
+#overview .quick-role{font-size:1.22em;font-weight:600;color:var(--white);line-height:1.25}
+#overview .facts{padding-left:10%}
+#overview .facts h3{font-size:1.14em;margin-bottom:.4em}
+#overview .facts h3:not(:first-child){margin-top:1.05em}
+#overview .facts li+li{margin-top:.13em}
+.quick-links{display:flex;gap:.55em 1.16em;align-items:center;flex-wrap:wrap;margin-top:1.06em;color:var(--white);font-size:.96em}
+.quick-links a{display:flex;align-items:center;gap:.45em}
+.quick-links a:hover,.quick-links a:focus-visible{text-decoration:underline;text-underline-offset:.22em}
+#overview .job{grid-template-columns:23% 1fr;padding:1.32em 0}
+#overview .job:last-child{padding-bottom:0}
+#overview .job .mono{margin:.22em 0 .53em}
+#overview .job time{padding:0}
+#overview .projects .pixel{margin-bottom:1.15em}
+#overview .projects p{margin:.68em 0 .9em}
+#overview .projects .mono{margin-bottom:1em}
+#overview .projects a{padding-top:.8em}
+#overview .mono,#overview time{font-size:.94rem}
+#overview footer{padding-top:1.2em}
+@media(max-width:940px){
+  .overview-top{gap:20px}
+  #overview .job{grid-template-columns:27% 1fr}
+  #overview .detail{font-size:1rem}
+}
+@media(max-width:760px){
+  #overview{width:calc(100vw - 24px);max-height:calc(100svh - 24px);padding:0 clamp(15px,4.8vw,32px) 24px}
+  .overview-top{display:grid;grid-template-columns:1fr auto auto;gap:0 12px;padding:.47em 0 0}
+  .overview-top strong{font-size:1rem}
+  .quick-resume{font-size:.88rem;min-height:34px;padding:0 .7em}
+  #overview .close{margin:0 -10px 0 -6px}
+  .quick-jumps{grid-area:2/1/3/-1;width:100%;gap:0;justify-content:space-between;font-size:.97rem}
+  .quick-jumps button{padding:.44em 0}
+  #overview .detail{padding:1.15em 0}
+  #overview .quick-profile h2{font-size:clamp(1.64rem,7.1vw,2.25rem)}
+  #overview .quick-role{font-size:1.05rem}
+  #overview .facts{margin-top:1.3em;border-top:1px dashed var(--line);padding:1.14em 0 0}
+  #overview .job time{margin-bottom:.4em}
+  #overview .projects article+article{margin-top:2em}
+  #overview .projects .pixel{margin-bottom:.6em}
+  .quick-links{font-size:.98rem}
+  .quick-links a:first-child{width:100%}
+}
+@media(max-width:350px){
+  .quick-resume svg{display:none}
+  .quick-links{font-size:.912rem}
+}
+@media(max-height:500px) and (min-width:561px){
+  .overview-top{display:flex;gap:13px;padding:4px 0;font-size:.88rem}
+  .overview-top strong{display:none}
+  .quick-jumps{width:auto;gap:16px;margin-right:auto}
+}

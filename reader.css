@@ -1,0 +1,87 @@
+/* A continuous document replaces the pinned PC scene on small screens. */
+.desktop-note,.reader[hidden]{display:none}
+.reader-mode{--gutter:clamp(26px,7.6vw,66px);scroll-padding-top:var(--top)}
+.reader-mode body{background:transparent}
+.reader-mode .paper{z-index:-1}
+.reader-mode header{
+  background:var(--blue);border-bottom:1px solid var(--line);padding-inline:var(--gutter)
+}
+.reader-mode .frame{position:fixed;z-index:10;box-shadow:0 0 0 var(--edge) var(--blue)}
+.reader-mode #home,.reader-mode .stage{
+  position:relative;top:auto;height:auto;min-height:0;overflow:visible;isolation:auto
+}
+.reader-mode #home{padding:var(--top) var(--gutter) 0;margin:auto;max-width:1000px;overflow-anchor:auto}
+.reader-mode #rig,.reader-mode .boot,.reader-mode .base,.reader-mode .explorer,.reader-mode #inspection{
+  display:none
+}
+.reader-mode .intro,.reader-mode #reach{
+  position:static;inset:auto;transform:none;translate:none;opacity:1;
+  text-align:left;width:100%;margin:0;visibility:visible
+}
+.reader-mode .intro{padding:clamp(38px,7svh,82px) 0 clamp(32px,5.8svh,68px)}
+.reader-mode h1{font-size:clamp(2.5rem,13.35vw,5.85rem);line-height:1.01;letter-spacing:-.052em;margin-bottom:.4em}
+.reader-mode .role{font-size:clamp(1rem,4.85vw,1.7rem);letter-spacing:-.01em}
+.reader-mode .summary{
+  max-width:30em;margin:.8em 0 0;font-size:clamp(1rem,3.95vw,1.19rem);line-height:1.52;text-wrap:pretty
+}
+.reader-mode .actions{justify-content:start;gap:clamp(9px,2.75vw,18px);margin-top:1.55rem}
+.reader-mode .actions .btn{min-height:46px;padding-inline:1em;font-size:clamp(.94rem,3.7vw,1.08rem)}
+.reader-mode .desktop-note{
+  display:flex;align-items:center;gap:.75em;max-width:32em;color:var(--ice);
+  margin-top:1.55rem;line-height:1.44;font-size:clamp(.875rem,3.4vw,.96rem);text-wrap:balance
+}
+.desktop-note svg{flex:none;width:1.55em;height:1.55em;stroke-width:1.55}
+.reader-mode .waypoint{display:block;position:relative;inset:auto!important;width:1px;height:0;scroll-margin:0}
+.reader-mode .reader .detail,.reader-mode #reach{
+  width:100%;padding:clamp(31px,6.4vw,56px) 0;border-top:1px solid var(--line);font-size:clamp(1rem,3.9vw,1.125rem);line-height:1.55
+}
+.reader-mode .reader h2,.reader-mode #reach h2{font-size:clamp(2rem,8.9vw,3rem);letter-spacing:-.036em;margin-bottom:.78em}
+.reader-mode .reader h3{font-size:clamp(1.25rem,5.78vw,1.7rem);line-height:1.21}
+.reader-mode .reader .lead,.reader-mode #reach .lead{font-size:1.06em;color:var(--ice);line-height:1.52}
+.reader .quick-profile p:last-child{margin-top:.8em}
+.reader .facts{border:0;padding:0;margin:1.8rem 0 0}
+.reader .facts h3{font-size:1.18em;margin:0 0 .38em}
+.reader .facts h3:not(:first-of-type){margin:1.2em 0 .38em}
+.reader .facts .mono{margin-top:.6em}
+.reader .about-grid{display:block}
+.reader .job{padding:1.45em 0;display:block}
+.reader .job:last-child{padding-bottom:0}
+.reader .job time{display:block;margin-bottom:.6em;padding:0}
+.reader .job .mono{margin:.35em 0 .8em}
+.reader .projects{display:block}
+.reader .projects .pixel{width:1.75em;height:1.45em;float:left;margin:0 .72em 0 0}
+.reader .projects h3{margin-bottom:.66em}
+.reader .projects p{clear:both;margin:0 0 .8em}
+.reader .projects a{border:none;padding:0;width:fit-content;min-height:38px}
+.reader .projects .mono{margin-bottom:.62em}
+.reader .projects article+article{margin-top:1.35em;padding-top:1.55em;border-top:1px dashed var(--line)}
+.reader .interest-links{display:flex;flex-wrap:wrap;gap:.6em;margin-top:1.37em}
+.reader .interest-links button{padding:.55em .88em;border:1px solid var(--line);min-height:42px;color:var(--white)}
+.reader .interest-links button:hover{background:var(--white);color:var(--blue)}
+.reader .mobile-game{margin-top:1.2em;display:inline-flex;align-items:center;gap:.65em;color:var(--white);min-height:40px}
+.reader .mobile-game svg{width:.85em;height:1em}
+.reader-mode #reach{padding-bottom:4.5em}
+.reader-mode #reach .mail-row{margin:.8em 0 1.9em;justify-content:flex-start;gap:.44em}
+.reader-mode #reach .mail-row>a{font-size:clamp(1rem,4.58vw,1.45rem);overflow-wrap:anywhere}
+.reader-mode #reach output{position:absolute;top:95%;left:0;font-size:.9em;text-align:left}
+.reader-mode #reach footer{display:flex;justify-content:flex-start;gap:.6em 1.1em;padding-top:1.35em}
+.reader-mode #reach footer>*{min-height:32px;display:inline-flex;align-items:center}
+@media(min-width:685px){
+  .reader .about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:5%}
+  .reader .facts{margin:0;border-left:1px dashed var(--line);padding-left:9%}
+  .reader .job{display:grid;grid-template-columns:28% 1fr}
+  .reader-mode h1{font-size:min(10vw,5.7rem)}
+  .reader-mode .intro{padding-block:clamp(32px,6svh,74px)}
+}
+@media(max-height:530px) and (min-width:561px){
+  .reader-mode h1{font-size:clamp(2.35rem,6vw,3.5rem)}
+  .reader-mode h1 br{display:none}
+  .reader-mode .intro{padding-block:24px}
+  .reader-mode .role{font-size:1.12rem}
+  .reader-mode .summary{max-width:38em;font-size:1rem}
+  .reader-mode .actions,.reader-mode .desktop-note{margin-top:1em}
+}
+@media(max-width:355px){
+  .reader-mode .actions .btn{padding-inline:.68em;gap:.42em;font-size:.92rem}
+  .reader-mode .intro{padding-block:32px}
+}

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aman Kumar Pandey — Software Development Engineer</title>
+<meta name="description" content="Aman Kumar Pandey builds backend systems, cloud infrastructure, and AI tools. Explore his work at TCS, Hitachi Digital Services and Zopdev, projects, and open-source contributions.">
+<meta name="theme-color" content="#00206B">
+<link rel="icon" href="pad.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="inspection.css">
+<link rel="stylesheet" href="entry.css">
+<link rel="stylesheet" href="interests.css">
+<link rel="stylesheet" href="reader.css">
+<script defer src="app.js"></script>
+<script defer src="screen.js"></script>
+<script defer src="interests.js"></script>
+<script defer src="layout.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.18c-3.2.7-3.88-1.36-3.88-1.36-.52-1.32-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.75 0C17.1 5.19 18.06 5.5 18.06 5.5c.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.18c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3 1.5h18q1.5 0 1.5 1.5v18q0 1.5-1.5 1.5H3q-1.5 0-1.5-1.5V3Q1.5 1.5 3 1.5ZM4.6 9.4v10h3.1v-10Zm1.55-5.05a1.81 1.81 0 1 0 0 3.62 1.81 1.81 0 1 0 0-3.62Zm3.6 5.05v10h3.1v-5c0-1.3.25-2.57 1.9-2.57 1.64 0 1.66 1.5 1.66 2.66v4.91h3.1v-5.51c0-2.71-.59-4.8-3.75-4.8a3.3 3.3 0 0 0-3 1.65V9.4Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="1.5" y="4.4" width="21" height="15.2" rx="2"/><path d="m2.5 6 9.5 7 9.5-7"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path d="M16 9q3 3 0 6M19 5q6 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2zM16.5 9.5l5 5m0-5-5 5"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="play-icon" viewBox="0 0 14 16"><path fill="currentColor" stroke="none" d="M1 0 14 8 1 16Z"/></symbol>
+</svg>
+<div class="paper" aria-hidden="true"></div>
+<a href="#about" class="skip">Skip to chapters</a>
+<header>
+  <a class="logo" href="#home" aria-label="Aman home"><img src="pad.svg" alt=""><span>Aman</span></a>
+  <nav id="menu" aria-label="Main"><a href="#story">My story</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <button class="quick-open" type="button" aria-controls="overview" aria-haspopup="dialog"><svg><use href="#file"/></svg>Quick view</button>
+  <button class="audio" aria-label="Sound" title="Turn sound on" aria-pressed="false"><svg><use href="#mute"/></svg></button>
+  <button class="hamburger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<main>
+<section id="home" aria-label="Interactive portfolio">
+  <div class="waypoint" id="story" aria-hidden="true"></div>
+  <div class="waypoint" id="about" aria-hidden="true"></div>
+  <div class="waypoint" id="education" aria-hidden="true"></div>
+  <div class="waypoint" id="problem-solving" aria-hidden="true"></div>
+  <div class="waypoint" id="projects" aria-hidden="true"></div>
+  <div class="waypoint" id="skills" aria-hidden="true"></div>
+  <div class="waypoint" id="experience" aria-hidden="true"></div>
+  <div class="waypoint" id="open-source" aria-hidden="true"></div>
+  <div class="waypoint" id="interests" aria-hidden="true"></div>
+  <div class="waypoint" id="contact" aria-hidden="true"></div>
+  <div class="stage" id="stage">
+    <div class="frame" aria-hidden="true"></div>
+    <div id="rig" role="group" aria-label="Interactive gaming PC blueprint">
+      <svg class="guides" aria-hidden="true"></svg>
+      <canvas id="machine" aria-hidden="true"></canvas>
+      <div class="chapter-labels" inert></div>
+      <div class="hint" hidden></div>
+    </div>
+    <div class="boot" hidden>
+      <div class="boot-terminal" aria-hidden="true">
+        <div class="boot-prompt"><span>&gt;</span> Initializing system</div>
+        <div class="check" style="--start:.48s">Processor<i></i><b>Online</b></div>
+        <div class="check" style="--start:1.38s">Memory<i></i><b>Online</b></div>
+        <div class="check" style="--start:2.28s">Graphics<i></i><b>Online</b></div>
+        <div class="boot-bar"></div>
+        <div class="boot-ready">&gt; Loading Aman’s portfolio<span></span></div>
+      </div>
+      <button type="button" class="skip-boot">Skip intro</button>
+    </div>
+    <script src="boot.js"></script>
+    <div class="intro">
+      <h1>Aman Kumar <br>Pandey<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="role">Software Development Engineer</p>
+      <p class="summary">I build backend systems, cloud infrastructure, and AI tools with Go, Python, and TypeScript.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects"><svg><use href="#play-icon"/></svg>View Projects</a>
+        <a class="btn" href="Aman_Kumar_Pandey_Resume.pdf" target="_blank" rel="noopener"><svg><use href="#file"/></svg>Resume</a>
+      </div>
+      <p class="desktop-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1.5"/><path d="M8 21h8m-4-4v4"/></svg><span>For the full 3D experience, visit on a PC or laptop.</span></p>
+    </div>
+    <div class="base">
+      <div class="socials">
+      <a href="https://github.com/gititdoneAMAN" aria-label="GitHub" target="_blank" rel="noopener"><svg><use href="#github"/></svg></a>
+      <a href="https://www.linkedin.com/in/aman-kumar-pandey-003842269/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg></a>
+      <a href="mailto:amandevbhardwaj@gmail.com" aria-label="Email Aman"><svg><use href="#mail"/></svg></a>
+    </div>
+      <button class="explode"><svg viewBox="0 0 24 32"><rect x="3" y="1" width="18" height="30" rx="9"/><path d="M12 7v6" stroke-width="2.5"/></svg> <span>Scroll to explore</span></button>
+      <button class="controls"><svg><use href="#play-icon"/></svg>Play <span>Star Catch</span></button>
+    </div>
+    <div class="explorer" inert>
+      <div class="selector" role="group" aria-label="PC components">
+        <div class="readout" aria-live="polite"><span id="part-index"></span><span id="part-name"></span></div>
+        <div class="buttons">
+          <button class="prev" aria-label="Previous component"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button id="inspect"><svg><use href="#play-icon"/></svg>Open chapter</button>
+          <button class="next" aria-label="Next component"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <button class="start-story">Scroll to continue</button>
+      <button id="assemble"><svg><use href="#layers"/></svg>Reassemble</button>
+    </div>
+<section inert id="inspection" aria-labelledby="story-title">
+  <div class="inspection-body">
+    <div class="inspect-header">
+      <div class="chapter-nav">
+        <div><span class="part-count"></span><button class="exit"><svg><use href="#layers"/></svg>All parts</button></div>
+        <div>
+          <button class="back" aria-label="Previous chapter"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+          <strong class="part-title"></strong>
+          <button class="forward" aria-label="Next chapter"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="look" role="group" aria-label="Rotatable PC component">
+      <svg class="leaders" aria-hidden="true"></svg>
+      <div class="pins"></div>
+    </div>
+    <div class="rotate-tools">
+      <button class="flip"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 5 2 9v6l6 4zm8 0 6 4v6l-6 4z"/></svg>Flip</button>
+      <button class="separate" aria-pressed="false"><svg><use href="#layers"/></svg><span>Separate</span></button>
+      <button class="reset">Reset</button>
+    </div>
+    <div class="chapter-text">
+      <h2 id="story-title" tabindex="-1"></h2>
+      <div class="tabs"><button class="story-tab" aria-pressed="true">My story</button><button class="spec-tab" aria-pressed="false">Hardware</button><span class="point-count"></span></div>
+      <div aria-live="polite" class="passage"><h3></h3><p></p><a></a><button class="hobby-open" aria-haspopup="dialog" aria-controls="hobby" hidden></button></div>
+    </div>
+    <div class="turn-hint">Drag to rotate &middot; Select a label to explore</div>
+  </div>
+  <div class="trail">
+    <button class="read-all"><svg><use href="#file"/></svg>Quick view</button>
+    <div class="track" role="group" aria-label="Jump to chapter"></div>
+    <button class="advance"><svg viewBox="0 0 24 32"><rect x="3" y="1" width="18" height="30" rx="9"/><path d="M12 7v6" stroke-width="2.5"/></svg><span>Scroll to continue</span></button>
+  </div>
+</section>
+<div class="reader" hidden></div>
+<section id="reach" class="detail" inert>
+  <h2>Get in touch<span>.</span></h2>
+  <p class="lead">Have a role in mind or a project to discuss?</p>
+  <div class="mail-row"><a href="mailto:amandevbhardwaj@gmail.com">amandevbhardwaj@gmail.com</a><button id="copy" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button><output aria-live="polite"></output></div>
+  <footer>
+    <a href="https://github.com/gititdoneAMAN" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/aman-kumar-pandey-003842269/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="Aman_Kumar_Pandey_Resume.pdf" download target="_blank" rel="noopener">Download resume</a>
+    <button class="read-all">Quick view</button><a href="#home">Back to top</a>
+  </footer>
+</section>
+  </div>
+</section>
+</main>
+<dialog aria-labelledby="game-title">
+  <button class="close" aria-label="Close game">&times;</button>
+  <h2 id="game-title">Star Catch</h2>
+  <canvas width="480" height="270" aria-label="Star Catch playing field"></canvas>
+  <p>Collect as many stars as you can in 30 seconds. Drag the ship or use the arrow keys to move.</p>
+  <button class="primary btn" id="play">Start game</button>
+  <output id="game-status" aria-live="polite"></output>
+</dialog>
+
+<dialog id="overview" aria-label="Aman Kumar Pandey — Quick view">
+  <div class="overview-top">
+    <strong>Quick view</strong>
+    <div class="quick-jumps" role="group" aria-label="Jump within quick view">
+      <button data-section="about">Profile</button>
+      <button data-section="experience">Experience</button>
+      <button data-section="projects">Projects</button>
+    </div>
+    <a href="Aman_Kumar_Pandey_Resume.pdf" download target="_blank" rel="noopener" class="quick-resume" aria-label="Download resume (PDF)"><svg><use href="#file"/></svg><span>Resume</span></a>
+    <button class="close" aria-label="Close quick view" autofocus>&times;</button>
+  </div>
+<section id="text-about" class="detail">
+  <div class="about-grid">
+    <div class="quick-profile">
+      <h2>Aman Kumar Pandey</h2>
+      <p class="quick-role">Software Development Engineer</p>
+      <p>I build backend services for banking and financial applications at Tata Consultancy Services.</p>
+      <p>I work with Go, Python, TypeScript, PostgreSQL, Docker and Kubernetes. I also contribute to <a href="https://github.com/gofr-dev/gofr/pull/2357" target="_blank" rel="noopener">GoFr</a>.</p>
+      <div class="quick-links">
+        <a href="mailto:amandevbhardwaj@gmail.com"><svg><use href="#mail"/></svg>amandevbhardwaj@gmail.com</a>
+        <a href="https://github.com/gititdoneAMAN" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/aman-kumar-pandey-003842269/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <div class="facts">
+      <h3>Education</h3>
+      <p>B.E. in Computer Science and Engineering<br>Global Academy of Technology, Bengaluru</p>
+      <p class="mono">2021 – 2025 &nbsp; · &nbsp; 9.40 / 10 CGPA</p>
+      <h3>Highlights</h3>
+      <ul><li>OCI Generative AI Professional</li><li>GATE CSE 2024 qualified</li><li>600+ LeetCode problems solved</li></ul>
+    </div>
+  </div>
+</section>
+<section id="text-experience" class="detail">
+  <h2>Experience<span>.</span></h2>
+  <article class="job"><time>Apr 2026 – Present</time><div><h3>Tata Consultancy Services</h3>
+    <div class="mono">Software Engineer · AI &amp; Backend</div>
+    <p>I develop and maintain backend services for financial applications. I also review code, write tests, and help resolve production issues.</p></div></article>
+  <article class="job"><time>Nov 2025 – Mar 2026</time><div><h3>Hitachi Digital Services</h3>
+    <div class="mono">Software Engineering Intern · AI &amp; Backend</div>
+    <p>I built a talent platform that cut screening effort by 40% across more than 500 profiles. A résumé screening tool I developed with recruiters reduced shortlisting time by 60%.</p>
+    <p>I also built a LangGraph agent that helped nontechnical teams search GDPR documents with over 90% retrieval accuracy.</p></div></article>
+  <article class="job"><time>Jun 2025 – Nov 2025</time><div><h3>Zopdev</h3>
+    <div class="mono">Software Development Engineer Intern · Cloud &amp; Go</div>
+    <p>I expanded the platform to AWS EKS, Azure AKS, and Oracle Cloud using Go SDKs. Reworking resource tagging with hash maps increased throughput by 20%.</p><p>I added a worker pool to prevent cascading failures during syncs and built Grafana dashboards that more than ten engineers used to monitor production.</p></div></article>
+</section>
+<section id="text-projects" class="detail">
+  <h2>Projects<span>.</span></h2>
+  <div class="projects">
+    <article><svg class="pixel" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 2h2V0h28v2h2v20h-2v2H2v-2H0zm2 4v16h28V6zm4 3h3v2h3v2h2v2h-2v2H9v2H6v-2h2v-2h3v-2H8v-2H6zm10 8h10v2H16z" fill-rule="evenodd"/></svg>
+      <h3>Harq</h3><p>A command-line coding agent that turns prompts into plans and code. It can search the web, run shell commands in a sandbox, and coordinate other agents.</p>
+      <div class="mono">Go · MCP · AWS Bedrock · Redis</div>
+      <a href="https://github.com/gititdoneAMAN/harq" target="_blank" rel="noopener" aria-label="Harq on GitHub"><svg><use href="#github"/></svg>View on GitHub</a></article>
+    <article><svg class="pixel" viewBox="0 0 32 24" aria-hidden="true"><path d="M6 22v-2H3v-2H1V10h2V8h4V5h2V3h3V1h8v2h3v2h2v4h4v2h2v7h-2v2h-3v2h-6v-3h6v-2h2v-5h-5v-2h-1V6h-3V4h-6v2h-3v5H5v2H4v4h2v2h6v3zM14 24v-9h-4v-2h2v-2h2V9h4v2h2v2h2v2h-4v9z"/></svg>
+      <h3>Frontend Deployer</h3><p>A pipeline that deploys React apps on AWS in under a minute. It streams build logs in real time so developers can follow each deployment without refreshing.</p>
+      <div class="mono">Next.js · Kafka · Docker · AWS</div>
+      <a href="https://github.com/gititdoneAMAN/FrontendDeployer" target="_blank" rel="noopener" aria-label="Frontend Deployer on GitHub"><svg><use href="#github"/></svg>View on GitHub</a></article>
+    <article><svg class="pixel" viewBox="0 0 32 24" aria-hidden="true"><path d="M6 0h12v2h3v3h2v10h-2v2h3v2h3v2h2v3h-5v-2h-2v-2h-2v-2h-2v2H6v-2H3v-3H1V5h2V2h3zm1 3v2H5v10h2v2h10v-2h2V5h-2V3zm1 3h8v5h-2v1h-3V9h2V8h-2v1H8zm3 7h3v2h-3z" fill-rule="evenodd"/></svg>
+      <h3>Doubt Solver</h3><p>A search tool that reads handwritten questions with Python OCR. It uses embeddings to find related answers in an archive in under a second.</p>
+      <div class="mono">Python · pgvector · LangChain</div>
+      <a href="https://github.com/gititdoneAMAN/doubtSolver" target="_blank" rel="noopener" aria-label="Doubt Solver on GitHub"><svg><use href="#github"/></svg>View on GitHub</a></article>
+  </div>
+</section>
+<section class="detail" id="text-interests">
+  <h2>Off the clock<span>.</span></h2>
+  <p class="lead">I follow FC Barcelona and like the 4-3-3 formation. My games of choice are Red Dead Redemption 2 and Grand Theft Auto VI. I’m currently learning inference engineering.</p>
+  <button id="cooldown" class="btn"><svg><use href="#layers"/></svg>Explore the cooling system</button>
+</section>
+<footer><a href="Aman_Kumar_Pandey_Resume.pdf" download target="_blank" rel="noopener">Download resume</a><a href="#contact">Contact</a></footer></dialog>
+<dialog id="hobby" aria-labelledby="hobby-title">
+  <div class="hobby-head"><span>Off the clock</span><button class="close" aria-label="Close hobby">&times;</button></div>
+  <h2 id="hobby-title"></h2>
+  <div class="hobby-art"></div>
+  <div class="hobby-options" role="group"></div>
+  <p class="hobby-note" aria-live="polite"></p>
+</dialog>
+</body></html>
